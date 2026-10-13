@@ -10,8 +10,8 @@ Feel free to reach out anytime if you have any fun ideas you want to share! I’
 Work Experience
 - 2024-04 ~ 2024-10: [D23E](https://d23e.ch/), intern. All about blockchain security, like fuzzer, swap aggregator, mev, etc.
 - 2024-10 ~ 2025-01: [Salus](https://salusec.io/), intern. Audit Solidity code
-- 2025-02 ~ 2026-01: [Semantic Layer](https://semanticlayer.io/), backend dev. We run the AI-drived bot, trading on polymarket
-- 2026-03 ~ now: [BiyaPay](https://www.biyapay.com/en), guess what I'm doing
+- 2025-02 ~ 2026-01: [Semantic Layer](https://semanticlayer.io/), full-time backend dev. We run the AI-drived bot, trading on polymarket
+- 2026-03 ~ now: [BiyaPay](https://www.biyapay.com/en), ful-time backend dev. I am responsible for the development of decentralized exchange infrastructure, including storage, execution, P2P networks, and system reboot, etc.
 
 Find me:
 
