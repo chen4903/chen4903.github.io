@@ -19,4 +19,3 @@ Find me:
 - X(Twitter): [@0xLEVI104](https://x.com/0xLEVI104)
 - Email: 0xlevi104@gmail.com
 - Github: [@chen4903](https://github.com/chen4903)
-- Telegram: @chen4903
